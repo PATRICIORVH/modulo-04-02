@@ -1,0 +1,19 @@
+{
+  "name": "modulo-04-02-constructores",
+  "version": "1.0.0",
+  "description": "Ejercicio práctico de Constructores - Cronómetro y Sumatoria en JavaScript",
+  "main": "main.js",
+  "scripts": {
+    "start": "open index.html"
+  },
+  "keywords": [
+    "constructores",
+    "clases",
+    "javascript",
+    "es6",
+    "cronometro",
+    "sumatoria"
+  ],
+  "author": "Bootcamp Full Stack Java",
+  "license": "MIT"
+}

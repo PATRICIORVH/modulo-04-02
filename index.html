@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constructores - Cronómetro y Sumatoria</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ejercicio de Constructores en JavaScript</h1>
+
+        <!-- SECCIÓN CRONÓMETRO -->
+        <section class="seccion">
+            <h2>⏱️ Cronómetro</h2>
+            <div class="cronometro-box">
+                <div class="tiempo-display" id="tiempoDisplay">0000</div>
+                <div class="botones">
+                    <button id="btnMostrarTiempo" class="btn btn-primary">Mostrar tiempo</button>
+                    <button id="btnReiniciar" class="btn btn-secondary">Reiniciar</button>
+                </div>
+            </div>
+            <div class="salida" id="salidaCronometro"></div>
+        </section>
+
+        <!-- SECCIÓN SUMATORIA -->
+        <section class="seccion">
+            <h2>➕ Sumatoria</h2>
+            <div class="sumatoria-box">
+                <button id="btnSumar" class="btn btn-primary">Sumar</button>
+            </div>
+            <div class="salida" id="salidaSumatoria"></div>
+        </section>
+    </div>
+
+    <script src="cronometro.js"></script>
+    <script src="sumatoria.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
